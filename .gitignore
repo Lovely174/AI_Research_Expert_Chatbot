@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment & IDEs
+.env
+.venv/
+env/
+venv/
+.vscode/
+.idea/
+
+# Local Vector databases & datasets (rebuilt on startup)
+data/processed/
+vectorstore/faiss_index/
+tests/temp_test_vectorstore/
+
+# App Logs
+logs/
+*.log
+
+# Streamlit config (if temporary)
+.streamlit/
